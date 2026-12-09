@@ -1,0 +1,24 @@
+# Local builds, diagnostics and backups
+/dist/
+/.build/
+*.app/
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local signing material and credentials
+Signing/
+signing-identity
+identity.sha1
+keychain-password
+*.keychain
+*.keychain-db
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.mobileprovision
+.env
+.env.*
+!.env.example
